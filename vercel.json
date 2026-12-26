@@ -2,6 +2,7 @@
   "redirects": [
     { "source": "/privacy-policy", "destination": "https://matteriatech.com/ariko/privacy", "permanent": false },
     { "source": "/terms-of-service", "destination": "https://matteriatech.com/ariko/terms", "permanent": false },
+    { "source": "/", "destination": "https://matteriatech.com/", "permanent": false },
     { "source": "/:path*", "destination": "https://matteriatech.com/:path*", "permanent": false }
   ]
 }
